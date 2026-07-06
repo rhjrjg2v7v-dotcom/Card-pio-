@@ -1,0 +1,6 @@
+{
+  "name": "Cardápio Digital SaaS",
+  "description": "Uma plataforma SaaS moderna para criação de cardápios digitais, gestão de pedidos em tempo real e administração de vendas para restaurantes e deliveries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
